@@ -189,7 +189,3 @@ curl -X POST http://localhost:5000/api/v1/products \
 ```
 
 ---
-
-## 👤 Author
-
-Built for the **PrimeTrade Backend Developer Intern** assignment.
